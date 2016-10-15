@@ -1,4 +1,4 @@
-https://github.com/Mystfit/Showtime
+https://github.com/Mystfit/Showtime-Live
 
 * Copy the contents of `Showtime_Live/Midi_Remote_Scripts` to your Remote scripts folder.
 ```
